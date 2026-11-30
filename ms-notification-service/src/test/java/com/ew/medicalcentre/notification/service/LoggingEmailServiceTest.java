@@ -4,7 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
 
-import com.ew.medicalcentre.notification.event.PatientRegisteredEvent;
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 
 class LoggingEmailServiceTest {
 

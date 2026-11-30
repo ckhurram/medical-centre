@@ -31,7 +31,6 @@ credentials.json
 logs/
 
 # Docker
-.dockerignore
 
 # IDE
 *.swp

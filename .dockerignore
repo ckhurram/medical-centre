@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# Build outputs
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Acceptance tests
+acceptance-test/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CI
+.github/

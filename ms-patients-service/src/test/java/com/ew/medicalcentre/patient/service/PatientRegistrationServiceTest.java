@@ -17,7 +17,7 @@ import org.mockito.MockitoAnnotations;
 import com.ew.medicalcentre.patient.dto.PatientProfileResponse;
 import com.ew.medicalcentre.patient.dto.PatientRegistrationRequest;
 import com.ew.medicalcentre.patient.event.PatientEventPublisher;
-import com.ew.medicalcentre.patient.event.PatientRegisteredEvent;
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 import com.ew.medicalcentre.patient.exception.PatientAlreadyExistsException;
 import com.ew.medicalcentre.patient.model.Patient;
 import com.ew.medicalcentre.patient.repository.PatientRepository;

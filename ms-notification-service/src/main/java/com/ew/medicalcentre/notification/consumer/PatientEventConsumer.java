@@ -1,6 +1,6 @@
 package com.ew.medicalcentre.notification.consumer;
 
-import com.ew.medicalcentre.notification.event.PatientRegisteredEvent;
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 import com.ew.medicalcentre.notification.service.EmailService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

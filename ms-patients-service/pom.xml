@@ -15,6 +15,12 @@
     <description>Patient registration and profile management microservice</description>
 
     <dependencies>
+        <!-- Shared events (patient domain events) -->
+        <dependency>
+            <groupId>com.ew.medicalcentre</groupId>
+            <artifactId>shared-events</artifactId>
+        </dependency>
+
         <!-- Spring Boot Starters -->
         <dependency>
             <groupId>org.springframework.boot</groupId>

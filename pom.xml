@@ -16,6 +16,7 @@
     </description>
 
     <modules>
+        <module>shared-events</module>
         <module>ms-patients-service</module>
         <module>ms-medics-service</module>
         <module>ms-appointments-service</module>

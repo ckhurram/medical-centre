@@ -1,6 +1,6 @@
 package com.ew.medicalcentre.notification.service;
 
-import com.ew.medicalcentre.notification.event.PatientRegisteredEvent;
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;

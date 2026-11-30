@@ -1,5 +1,12 @@
 version: '3.9'
 
+# Build context convention:
+#   Backend services build with root context (`.`) and a service-specific
+#   Dockerfile path (e.g. `dockerfile: ms-<service>/Dockerfile`), matching
+#   the COPY paths inside each backend Dockerfile.
+#   Frontend (`medical-centre-ui`) builds with its own subdirectory context
+#   (`./medical-centre-ui`) because its Dockerfile lives there.
+
 services:
   # ──────────────────────────────────────────────
   # Message Broker

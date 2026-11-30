@@ -1,5 +1,6 @@
 package com.ew.medicalcentre.patient.event;
 
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;

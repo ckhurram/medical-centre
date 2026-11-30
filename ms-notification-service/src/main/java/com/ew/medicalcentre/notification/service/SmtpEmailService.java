@@ -1,6 +1,6 @@
 package com.ew.medicalcentre.notification.service;
 
-import com.ew.medicalcentre.notification.event.PatientRegisteredEvent;
+import com.ew.medicalcentre.shared.event.PatientRegisteredEvent;
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeMessage;
 import lombok.RequiredArgsConstructor;

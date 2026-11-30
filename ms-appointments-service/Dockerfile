@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25-jdk-alpine AS build
+FROM maven:3.9.8-eclipse-temurin-25-alpine AS build
 WORKDIR /app
 COPY pom.xml .
 COPY ms-appointments-service/pom.xml ./ms-appointments-service/pom.xml

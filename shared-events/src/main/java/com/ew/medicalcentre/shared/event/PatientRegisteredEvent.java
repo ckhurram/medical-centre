@@ -1,4 +1,4 @@
-package com.ew.medicalcentre.patient.event;
+package com.ew.medicalcentre.shared.event;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -9,6 +9,7 @@ import java.time.Instant;
 
 /**
  * Event published when a patient is successfully registered.
+ * Shared between patients-service (producer) and notification-service (consumer).
  * Matches Avro schema: shared/schemas/avro/patient-registered.avsc
  *
  * Uses Lombok to generate constructors, getters and setters.
