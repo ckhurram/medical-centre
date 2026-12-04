@@ -16,8 +16,6 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 public class PatientEventConsumer {
 
-    private final EmailService emailService;
-
     @KafkaListener(topics = "patient-events", groupId = "notification-service")
     public void onPatientRegistered(PatientRegisteredEvent event) {
         log.info("Received PatientRegisteredEvent for patientId: {}", event.getPatientId());

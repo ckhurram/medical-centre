@@ -19,6 +19,7 @@
         <dependency>
             <groupId>com.ew.medicalcentre</groupId>
             <artifactId>shared-events</artifactId>
+            <version>1.0.0</version>
         </dependency>
 
         <!-- Spring Boot Starters -->
