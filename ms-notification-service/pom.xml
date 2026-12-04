@@ -136,6 +136,29 @@
                     <target>${java.version}</target>
                 </configuration>
             </plugin>
+            <!-- JaCoCo Code Coverage - exclude main class with no business logic -->
+            <plugin>
+                <groupId>org.jacoco</groupId>
+                <artifactId>jacoco-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>default-prepare-agent</id>
+                        <configuration>
+                            <excludes>
+                                <exclude>**/*NotificationServiceApplication*</exclude>
+                            </excludes>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>default-check</id>
+                        <configuration>
+                            <excludes>
+                                <exclude>**/*NotificationServiceApplication*</exclude>
+                            </excludes>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
         </plugins>
     </build>
 </project>
