@@ -1,8 +1,9 @@
-FROM maven:3.9.8-eclipse-temurin-25-alpine AS build
+FROM eclipse-temurin:25-jdk-alpine AS build
 WORKDIR /app
 COPY pom.xml .
 COPY ms-patients-service/pom.xml ./ms-patients-service/pom.xml
 COPY ms-patients-service/src ./ms-patients-service/src
+RUN apk add --no-cache maven
 RUN mvn -f ms-patients-service/pom.xml clean package -DskipTests
 
 FROM eclipse-temurin:25-jre-alpine

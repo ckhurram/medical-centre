@@ -1,8 +1,9 @@
-FROM maven:3.9.8-eclipse-temurin-25-alpine AS build
+FROM eclipse-temurin:25-jdk-alpine AS build
 WORKDIR /app
 COPY pom.xml .
 COPY ms-api-gateway/pom.xml ./ms-api-gateway/pom.xml
 COPY ms-api-gateway/src ./ms-api-gateway/src
+RUN apk add --no-cache maven
 RUN mvn -f ms-api-gateway/pom.xml clean package -DskipTests
 
 FROM eclipse-temurin:25-jre-alpine
