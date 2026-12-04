@@ -30,7 +30,7 @@ jobs:
           cache: maven
 
       - name: Build and test ${{ matrix.service }}
-        run: mvn -pl ${{ matrix.service }} clean verify
+        run: mvn -pl ${{ matrix.service }} -am clean verify
 
       - name: Upload JaCoCo Coverage Report
         uses: actions/upload-artifact@v4
